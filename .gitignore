@@ -1,0 +1,21 @@
+# Environments
+code_venv/
+.env
+
+# Backend
+__pycache__/
+*.py[cod]
+backend/node_modules/
+
+# Models (Large Files)
+*.gguf
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# OS/Editor
+.DS_Store
+.vscode/
+.idea/
